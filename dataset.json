@@ -1,0 +1,22 @@
+{
+  "base_price": 4995,
+  "beamstation_catalog_url": "https://beamstation.com/datasets",
+  "beamstation_origin": "https://beamstation.com",
+  "category_group_name": "Restaurants",
+  "config_category": "expansion",
+  "config_description": "The \"Blue Ocean\" Map. Specific markets where category demand is high (active sentiments) but supply is thin (<5 competitors) in cities with 50k+ population.\n\nThese records are the only locations in Pennsylvania that pass a strict tri-factor test for high density, severe market undersupply, and immediate micro-radius opportunity.",
+  "config_name": "White Space Finder in Pennsylvania, US",
+  "export_job_id": "3fd94a51-9db0-4419-a849-0e854aa0ef75",
+  "github_org": "Beamstation-Datasets",
+  "id_short": 686951,
+  "location_name": "Pennsylvania",
+  "location_type": "state",
+  "repo_name": "white-space-finder-in-pennsylvania-us-sample-686951",
+  "sample_b2_path": "b2-export:BeamStation-ExportFiles/686951/beamstation_686951_food_and_drink-us-pa_SAMPLE_DIST.csv",
+  "sample_pct": 10.3,
+  "sample_records": 17,
+  "sample_sha256": "b9f28da2aa69f1e9350d5cbc193edf6c28a7967b919595edd1565b04d97517c1",
+  "sample_size_bytes": 80799,
+  "total_records": 165,
+  "updated_at": "2026-03-31T22:38:57.756565+00:00"
+}
