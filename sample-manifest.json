@@ -1,0 +1,12 @@
+{
+  "export_job_id": "3fd94a51-9db0-4419-a849-0e854aa0ef75",
+  "id_short": 686951,
+  "published_at": "2026-04-16T07:50:44Z",
+  "repo_name": "white-space-finder-in-pennsylvania-us-sample-686951",
+  "sample_asset_name": "beamstation_686951_food_and_drink-us-pa_SAMPLE_DIST.csv",
+  "sample_b2_path": "b2-export:BeamStation-ExportFiles/686951/beamstation_686951_food_and_drink-us-pa_SAMPLE_DIST.csv",
+  "sample_records": 17,
+  "sample_sha256": "b9f28da2aa69f1e9350d5cbc193edf6c28a7967b919595edd1565b04d97517c1",
+  "sample_size_bytes": 80799,
+  "total_records": 165
+}
