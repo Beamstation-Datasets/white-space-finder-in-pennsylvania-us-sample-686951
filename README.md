@@ -9,9 +9,9 @@
 | Dataset ID | `686951` |
 | Location | Pennsylvania |
 | Category | Restaurants |
-| Full dataset size | 165 records |
-| Free sample size | 17 records (10.3%) |
-| Last export | 2026-03-31T22:38:57.756565+00:00 |
+| Full dataset size | 178 records |
+| Free sample size | 17 records (9.55%) |
+| Last export | 2026-04-15T00:32:38.120152+00:00 |
 | Download | [Latest release asset](https://github.com/Beamstation-Datasets/white-space-finder-in-pennsylvania-us-sample-686951/releases/download/sample-latest/beamstation_686951_food_and_drink-us-pa_SAMPLE_DIST.csv) |
 
 ## What is in this sample
