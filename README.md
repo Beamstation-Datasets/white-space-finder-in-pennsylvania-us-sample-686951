@@ -1,6 +1,6 @@
 # White Space Finder in Pennsylvania, US
 
-> Free BeamStation sample export with 15 rows and masked direct-contact fields.
+> Free BeamStation sample export with 7 rows and masked direct-contact fields.
 
 ## Snapshot
 
@@ -9,9 +9,9 @@
 | Dataset ID | `686951` |
 | Location | Pennsylvania |
 | Category | Restaurants |
-| Full dataset size | 150 records |
-| Free sample size | 15 records (10.0%) |
-| Last export | 2026-04-22T04:40:08.260586+00:00 |
+| Full dataset size | 74 records |
+| Free sample size | 7 records (9.46%) |
+| Last export | 2026-04-29T07:01:43.281369+00:00 |
 | Download | [Latest release asset](https://github.com/Beamstation-Datasets/white-space-finder-in-pennsylvania-us-sample-686951/releases/download/sample-latest/beamstation_686951_food_and_drink-us-pa_SAMPLE_DIST.csv) |
 
 ## What is in this sample
